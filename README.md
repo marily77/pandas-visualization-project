@@ -8,6 +8,12 @@ The goal is to transform cleaned data into meaningful insights through visual an
 
 ---
 
+##  Note
+This project is based on an exercise from TalTech Machine Learning course.
+The original task and dataset structure were provided by the course.
+
+---
+
 ##  Skills Demonstrated
 
 * Data analysis with Pandas
